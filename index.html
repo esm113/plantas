@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Plantas - Guía rápida</title>
+<style>
+:root{
+--bg:#f6fbf7;
+--card:#ffffff;
+--accent:#2f8f4f;
+--muted:#6b7280;
+--glass: rgba(255,255,255,0.6);
+font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,var(--bg),#eef7ef);color:#0b1220;}
+header{background:linear-gradient(90deg,var(--accent),#5fb778);color:white;padding:40px 20px;text-align:center}
+header h1{margin:0;font-size:clamp(1.6rem,3vw,2.4rem);letter-spacing:0.4px}
+header p{margin:8px 0 0;opacity:0.95}
+
+
+.container{max-width:1100px;margin:28px auto;padding:0 18px}
+.intro{display:flex;gap:18px;align-items:center;margin-bottom:18px}
+.intro .lead{flex:1;background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+.intro .lead h2{margin:0 0 6px;font-size:1.1rem}
+.intro .lead p{margin:0;color:var(--muted)}
+.intro .cta{width:180px;text-align:center}
+.btn{display:inline-block;background:var(--accent);color:white;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+
+
+/* grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(12,18,30,0.06);display:flex;flex-direction:column;gap:12px}
+.thumb{height:140px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,rgba(47,143,79,0.06),rgba(47,143,79,0.02));}
+.thumb svg{width:82px;height:82px;opacity:0.95}
+.card h3{margin:0;font-size:1.05rem}
+.card p{margin:0;color:var(--muted);font-size:0.95rem}
+.meta{display:flex;gap:8px;align-items:center;font-size:0.9rem;color:var(--muted)}
+.tag{background:var(--glass);padding:6px 8px;border-radius:999px;font-weight:600}
+
+
+footer{margin:32px 0 64px;text-align:center;color:var(--muted)}
+
+
+/* responsive small */
+@media (max-width:520px){
+.intro{flex-direction:column}
+.intro .cta{width:100%}
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Verde y Vida</h1>
+<h2>Guía rápida de plantas</h2>
+<p>Ideas sencillas para plantas de interior y cuidados básicos.</p>
+</header>
+
+
+<main class="container">
+<section class="intro">
+<div class="lead">
+<h2>Bienvenido/a</h2>
+<p>Esta página muestra algunas plantas fáciles de cuidar, sus características principales y consejos rápidos sobre riego, luz y ubicación.</p>
+</div>
+<div class="cta">
+<a class="btn" href="#catalogo">Ver catálogo</a>
+</div>
+</section>
+
+
+<section id="catalogo" class="grid">
+<!-- Card 1 -->
+<article class="card">
+<div class="thumb" aria-hidden="true">
+<img src="th.jpg" 
+         alt="Sansevieria" 
+         style="width:100%; height:100%; object-fit:cover; border-radius:10px;">
+</div>
+<h3>Sansevieria (Lengua de suegra)</h3>
+<p>Planta resistente ideal para interiores. Tolera poca luz y requiere riego esporádico.</p>
+<div class="meta"><span class="tag">Baja agua</span><span>•</span><span>Luz indirecta</span></div>
+</article>
+
+
+<!-- Card 2 -->
+<article class="card">
+<div class="thumb" aria-hidden="true">
+<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="32" cy="32" r="26" fill="#a7e9c7"/>
+<path d="M22 40C26 36 30 34 34 34C38 34 42 36 46 40" stroke="#2f8f4f" stroke-width="2" stroke-linecap="round"/>
+<path d="M32 18C34 22 36 24 40 26" stroke="#2f8f4f" stroke-width="2" stroke-linecap="round"/>
